@@ -1,0 +1,42 @@
+header{
+background-color: rgb(254, 255, 255);
+width: 100%;
+position: fixed;
+display: flex;
+justify-content: space-between;
+align-items: center;
+z-index: 100000000000000000000000000000000000000000000000000000;
+
+}
+.contant{
+justify-content: center;
+display: flex;
+flex-direction: row;
+justify-content: center;
+
+}
+.title{
+    justify-content: center;
+    font-size: large;
+    font-weight: 800;
+    color: rgb(101, 101, 237);
+}
+
+.cards {
+    background-color: #fff;
+    width: 21.25em;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 15px;
+    box-shadow: scale(1.1);
+
+}
+.cards .icon{
+    color: var(blue);
+    font-size: 8em;
+    text-align: center;
+
+}
+.cards.hover{
+    transform: scale(1.1);
+}
